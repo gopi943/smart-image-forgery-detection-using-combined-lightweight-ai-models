@@ -1,0 +1,19 @@
+{
+  "cm_threshold": 0.2,
+  "sp_threshold": 0.41999999999999993,
+  "cm_method": "isotonic",
+  "sp_method": "isotonic",
+  "cm_delta": 0.0,
+  "sp_delta": 0.0,
+  "decision_score": 0.9423111434520889,
+  "decision_auth_fpr": 0.02837573385518591,
+  "decision_cm_recall": 0.8479338842975207,
+  "decision_sp_recall": 0.9780621572212066,
+  "cm_ece": 2.6987780846380007e-18,
+  "sp_ece": 4.191256152135206e-18,
+  "cm_mce": 1.1102230246251565e-16,
+  "sp_mce": 2.220446049250313e-16,
+  "cm_brier": 0.014792760457736039,
+  "sp_brier": 0.0195690510149549,
+  "cal_samples": 8450
+}

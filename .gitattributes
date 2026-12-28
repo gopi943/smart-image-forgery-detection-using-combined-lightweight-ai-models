@@ -1,0 +1,4 @@
+*.pth filter=lfs diff=lfs merge=lfs -text
+*.onnx binary
+*.onnx.data binary
+*.pkl binary
